@@ -1,0 +1,1 @@
+MONO is deployed through the GitHub Actions workflow in .github/workflows/pages.yml.
