@@ -2,13 +2,13 @@
   "id": "./",
   "name": "MONO — Personal Growth",
   "short_name": "MONO",
-  "description": "Личное развитие, привычки и ежедневная осознанность",
+  "description": "Личное пространство для осознанности, рефлексии и развития.",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#101010",
-  "theme_color": "#101010",
+  "background_color": "#111210",
+  "theme_color": "#111210",
   "orientation": "portrait",
   "icons": [
     {
